@@ -1,14 +1,11 @@
-import { useState } from 'react'
-
-
-function App() {
-  const [count, setCount] = useState(0)
-
+import Home from './pages/Home'
+import styles from './App.module.css'
+ 
+export default function App() {
   return (
-    <>
-    
-    </>
+    <div className={styles.app}>
+      <Home />
+    </div>
   )
 }
-
-export default App
+ 
