@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
-import data from '../data/pokedex-data.json'
-import SearchBar from '../components/SearchBar'
-import PokemonItem from '../components/PokemonItem'
+import data from '../../data/pokedex-data.json'
+import SearchBar from '../../components/serach-bar/SearchBar.jsx'
+import PokemonItem from '../../components/pokemon-item/PokemonItem.jsx'
 import styles from './Home.module.css'
 
 const API = 'https://pokeapi.co/api/v2'
@@ -24,7 +24,10 @@ export default function Home() {
 
   useEffect(() => {
     fetch(`${API}/pokemon?limit=${LIMIT}`)
-      .then((res) => res.json())
+      .then((res) => {
+        if (!res.ok) throw new Error(`PokéAPI respondeu com status ${res.status}`)
+        return res.json()
+      })
       .then((json) => {
         setPokemons(json.results.map((p) => ({ id: idFromUrl(p.url), name: p.name })))
         setStatus('ok')
@@ -33,15 +36,20 @@ export default function Home() {
   }, [])
 
   useEffect(() => {
-    if (!type) {
-      setTypeIds(null)
-      return
-    }
+    if (!type) return
     let cancelled = false
     fetch(`${API}/type/${type.toLowerCase()}`)
-      .then((res) => res.json())
+      .then((res) => {
+        if (!res.ok) throw new Error(`PokéAPI respondeu com status ${res.status}`)
+        return res.json()
+      })
       .then((json) => {
-        if (!cancelled) setTypeIds(new Set(json.pokemon.map((p) => idFromUrl(p.pokemon.url))))
+        if (!cancelled) {
+          setTypeIds({
+            type,
+            ids: new Set(json.pokemon.map((p) => idFromUrl(p.pokemon.url))),
+          })
+        }
       })
       .catch(() => {
         if (!cancelled) setTypeIds(null)
@@ -54,11 +62,11 @@ export default function Home() {
   const filtered = useMemo(() => {
     const text = normalize(query).replace('#', '')
     return pokemons.filter((p) => {
-      if (typeIds && !typeIds.has(p.id)) return false
+      if (typeIds?.type === type && !typeIds.ids.has(p.id)) return false
       if (!text) return true
       return mode === 'id' ? String(p.id).startsWith(text) : p.name.includes(text)
     })
-  }, [pokemons, query, mode, typeIds])
+  }, [pokemons, query, mode, type, typeIds])
 
   return (
     <main className={styles.dex}>
