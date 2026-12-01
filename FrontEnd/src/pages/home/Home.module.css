@@ -49,6 +49,17 @@
   color: #fff;
 }
 
+.create {
+  margin: 0 2px 10px;
+  padding: 6px 12px;
+  border: 2px solid #8f1a13;
+  border-radius: 6px;
+  background: #cfe8c4;
+  color: #222;
+  font: inherit;
+  cursor: pointer;
+}
+
 .count {
   margin: 0 2px 8px;
   min-height: 1em;

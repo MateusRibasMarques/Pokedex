@@ -1,13 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
-import data from '../../data/pokedex-data.json'
+import { createPokemon, deletePokemon, listPokemons, updatePokemon } from '../../services/pokemonApi.js'
+import pokemonTypes from '../../data/pokemonTypes.js'
 import SearchBar from '../../components/serach-bar/SearchBar.jsx'
 import PokemonItem from '../../components/pokemon-item/PokemonItem.jsx'
+import PokemonForm from '../../components/pokemon-form/PokemonForm.jsx'
 import styles from './Home.module.css'
 
-const API = 'https://pokeapi.co/api/v2'
-const LIMIT = 151
-
-const idFromUrl = (url) => Number(url.split('/').filter(Boolean).pop())
 const normalize = (text) =>
   text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim()
 
@@ -17,56 +15,82 @@ export default function Home() {
   const [mode, setMode] = useState('name')
   const [query, setQuery] = useState('')
   const [type, setType] = useState('')
-  const [typeIds, setTypeIds] = useState(null)
   const [openId, setOpenId] = useState(null)
-
-  const types = data.types.filter((t) => t.id !== 0)
+  const [form, setForm] = useState(null)
+  const [listRevision, setListRevision] = useState(0)
+  const [deletingId, setDeletingId] = useState(null)
+  const [deleteError, setDeleteError] = useState(null)
 
   useEffect(() => {
-    fetch(`${API}/pokemon?limit=${LIMIT}`)
-      .then((res) => {
-        if (!res.ok) throw new Error(`PokéAPI respondeu com status ${res.status}`)
-        return res.json()
-      })
-      .then((json) => {
-        setPokemons(json.results.map((p) => ({ id: idFromUrl(p.url), name: p.name })))
+    let cancelled = false
+
+    listPokemons()
+      .then((items) => {
+        if (cancelled) return
+        setPokemons(items)
         setStatus('ok')
       })
-      .catch(() => setStatus('error'))
-  }, [])
-
-  useEffect(() => {
-    if (!type) return
-    let cancelled = false
-    fetch(`${API}/type/${type.toLowerCase()}`)
-      .then((res) => {
-        if (!res.ok) throw new Error(`PokéAPI respondeu com status ${res.status}`)
-        return res.json()
-      })
-      .then((json) => {
-        if (!cancelled) {
-          setTypeIds({
-            type,
-            ids: new Set(json.pokemon.map((p) => idFromUrl(p.pokemon.url))),
-          })
-        }
-      })
       .catch(() => {
-        if (!cancelled) setTypeIds(null)
+        if (!cancelled) setStatus('error')
       })
+
     return () => {
       cancelled = true
     }
-  }, [type])
+  }, [listRevision])
+
+  async function handleSave(pokemon) {
+    if (form.pokemon) {
+      await updatePokemon(form.pokemon.id, pokemon)
+    } else {
+      await createPokemon(pokemon)
+    }
+    setForm(null)
+    reloadList()
+  }
+
+  function reloadList() {
+    setStatus('loading')
+    setListRevision((revision) => revision + 1)
+  }
+
+  async function handleDelete(pokemon) {
+    if (!window.confirm(`Excluir ${pokemon.name} da Pokédex?`)) return
+
+    setDeleteError(null)
+    setDeletingId(pokemon.id)
+    try {
+      await deletePokemon(pokemon.id)
+      setPokemons((items) => items.filter((item) => item.id !== pokemon.id))
+      setOpenId((id) => id === pokemon.id ? null : id)
+      reloadList()
+    } catch (error) {
+      setDeleteError({
+        id: pokemon.id,
+        message: error instanceof TypeError ? 'Não foi possível conectar à API.' : error.message,
+      })
+    } finally {
+      setDeletingId(null)
+    }
+  }
 
   const filtered = useMemo(() => {
     const text = normalize(query).replace('#', '')
     return pokemons.filter((p) => {
-      if (typeIds?.type === type && !typeIds.ids.has(p.id)) return false
+      if (
+        type &&
+        !p.types.some((pokemonType) => normalize(pokemonType.name) === normalize(type))
+      ) {
+        return false
+      }
       if (!text) return true
-      return mode === 'id' ? String(p.id).startsWith(text) : p.name.includes(text)
+      return mode === 'id'
+        ? String(p.id).startsWith(text)
+        : normalize(p.name).includes(text)
     })
-  }, [pokemons, query, mode, type, typeIds])
+  }, [pokemons, query, mode, type])
+
+  const actionsDisabled = status !== 'ok' || form !== null || deletingId !== null
 
   return (
     <main className={styles.dex}>
@@ -85,22 +109,44 @@ export default function Home() {
         onQueryChange={setQuery}
         type={type}
         onTypeChange={setType}
-        types={types}
+        types={pokemonTypes}
       />
 
-      <p className={styles.count}>
+      {form ? (
+        <PokemonForm
+          pokemon={form.pokemon}
+          onSave={handleSave}
+          onCancel={() => setForm(null)}
+        />
+      ) : (
+        <button
+          type="button"
+          className={styles.create}
+          onClick={() => setForm({ pokemon: null })}
+          disabled={actionsDisabled}
+        >
+          Novo Pokémon
+        </button>
+      )}
+
+      <p className={styles.count} role="status">
         {status === 'ok' ? `${filtered.length} de ${pokemons.length} Pokémon` : ''}
       </p>
 
-      <ul className={styles.list}>
+      <ul className={styles.list} aria-busy={status === 'loading'}>
         {status === 'loading' && <li className={styles.message}>Carregando Pokémon...</li>}
         {status === 'error' && (
           <li className={styles.message}>
-            Não foi possível carregar a lista. Verifique sua conexão e recarregue.
+            <p role="alert">Não foi possível carregar a lista de Pokémon.</p>
+            <button type="button" onClick={reloadList}>Tentar novamente</button>
           </li>
         )}
         {status === 'ok' && filtered.length === 0 && (
-          <li className={styles.message}>Nenhum Pokémon encontrado.</li>
+          <li className={styles.message}>
+            {pokemons.length === 0
+              ? 'Nenhum Pokémon cadastrado.'
+              : 'Nenhum Pokémon corresponde aos filtros.'}
+          </li>
         )}
         {filtered.map((pokemon) => (
           <PokemonItem
@@ -108,6 +154,10 @@ export default function Home() {
             pokemon={pokemon}
             open={openId === pokemon.id}
             onToggle={() => setOpenId(openId === pokemon.id ? null : pokemon.id)}
+            onEdit={actionsDisabled ? undefined : () => setForm({ pokemon })}
+            onDelete={actionsDisabled ? undefined : () => handleDelete(pokemon)}
+            deleting={deletingId === pokemon.id}
+            deleteError={deleteError?.id === pokemon.id ? deleteError.message : null}
           />
         ))}
       </ul>

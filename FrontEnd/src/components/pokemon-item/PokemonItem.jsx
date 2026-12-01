@@ -1,8 +1,5 @@
-import data from '../../data/pokedex-data.json'
 import typeColors from '../../data/typeColors.js'
 import styles from './PokemonItem.module.css'
-
-const pokemonById = new Map(data.pokemon.map((pokemon) => [pokemon.id, pokemon]))
 
 const formatName = (name) =>
   name.replace(/-/g, ' ').replace(/\b\w/g, (letter) => letter.toUpperCase())
@@ -16,8 +13,9 @@ const statLabels = {
   speed: 'Velocidade',
 }
 
-export default function PokemonItem({ pokemon, open, onToggle }) {
-  const details = pokemonById.get(pokemon.id)
+export default function PokemonItem({
+  pokemon, open, onToggle, onEdit, onDelete, deleting, deleteError,
+}) {
   const sprite = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${pokemon.id}.png`
 
   return (
@@ -34,6 +32,11 @@ export default function PokemonItem({ pokemon, open, onToggle }) {
           src={sprite}
           alt=""
           loading="lazy"
+          onError={(event) => {
+            if (!event.currentTarget.src.endsWith('/favicon.svg')) {
+              event.currentTarget.src = '/favicon.svg'
+            }
+          }}
           width="56"
           height="56"
         />
@@ -41,13 +44,13 @@ export default function PokemonItem({ pokemon, open, onToggle }) {
         <span className={styles.name}>{formatName(pokemon.name)}</span>
         <span className={styles.toggle}>{open ? '−' : '+'}</span>
       </button>
-      {open && details && (
+      {open && (
         <div className={styles.details} id={`pokemon-details-${pokemon.id}`}>
           <div className={styles.types} aria-label="Tipos">
-            {details.types.map((type) => (
+            {pokemon.types.map((type) => (
               <span
                 className={styles.type}
-                key={type.id}
+                key={`${type.id}-${type.name}`}
                 style={{ backgroundColor: typeColors[type.name.toLowerCase()] ?? '#777' }}
               >
                 {type.name}
@@ -55,13 +58,20 @@ export default function PokemonItem({ pokemon, open, onToggle }) {
             ))}
           </div>
           <dl className={styles.stats}>
-            {Object.entries(details.stats).map(([stat, value]) => (
+            {Object.entries(pokemon.stats ?? {}).map(([stat, value]) => (
               <div className={styles.stat} key={stat}>
                 <dt>{statLabels[stat] ?? stat}</dt>
                 <dd>{value}</dd>
               </div>
             ))}
           </dl>
+          <div className={styles.actions}>
+            <button type="button" disabled={!onEdit} onClick={onEdit}>Editar</button>
+            <button type="button" disabled={!onDelete} onClick={onDelete}>
+              {deleting ? 'Excluindo...' : 'Excluir'}
+            </button>
+          </div>
+          {deleteError && <p className={styles.error} role="alert">{deleteError}</p>}
         </div>
       )}
     </li>
