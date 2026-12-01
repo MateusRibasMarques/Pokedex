@@ -12,11 +12,11 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -34,11 +34,11 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -56,11 +56,11 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -78,7 +78,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -96,7 +96,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -114,11 +114,11 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       },
       {
-        "id": 7,
+        "id": 10,
         "name": "Flying"
       }
     ]
@@ -130,13 +130,13 @@
       "hp": 44,
       "attack": 48,
       "defense": 65,
-      "specialAttack": 50,
-      "specialDefense": 64,
+      "specialAttack": 60,
+      "specialDefense": 54,
       "speed": 43
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -154,7 +154,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -172,7 +172,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -190,7 +190,7 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       }
     ]
@@ -208,7 +208,7 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       }
     ]
@@ -220,17 +220,17 @@
       "hp": 60,
       "attack": 45,
       "defense": 50,
-      "specialAttack": 90,
+      "specialAttack": 80,
       "specialDefense": 80,
       "speed": 70
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 7,
+        "id": 10,
         "name": "Flying"
       }
     ]
@@ -248,11 +248,11 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -270,11 +270,11 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -284,19 +284,19 @@
     "name": "Beedrill",
     "stats": {
       "hp": 65,
-      "attack": 90,
+      "attack": 80,
       "defense": 40,
-      "specialAttack": 45,
+      "specialAttack": 40,
       "specialDefense": 80,
       "speed": 75
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -314,12 +314,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 1,
+        "name": "Normal"
       },
       {
-        "id": 13,
-        "name": "Normal"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -336,12 +336,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 1,
+        "name": "Normal"
       },
       {
-        "id": 13,
-        "name": "Normal"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -354,16 +354,16 @@
       "defense": 75,
       "specialAttack": 70,
       "specialDefense": 70,
-      "speed": 101
+      "speed": 91
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 1,
+        "name": "Normal"
       },
       {
-        "id": 13,
-        "name": "Normal"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -380,7 +380,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -398,7 +398,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -416,12 +416,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 1,
+        "name": "Normal"
       },
       {
-        "id": 13,
-        "name": "Normal"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -438,12 +438,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 1,
+        "name": "Normal"
       },
       {
-        "id": 13,
-        "name": "Normal"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -451,7 +451,7 @@
     "id": 23,
     "name": "Ekans",
     "stats": {
-      "hp": 35,
+      "hp": 30,
       "attack": 60,
       "defense": 44,
       "specialAttack": 40,
@@ -460,7 +460,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -470,7 +470,7 @@
     "name": "Arbok",
     "stats": {
       "hp": 60,
-      "attack": 95,
+      "attack": 85,
       "defense": 69,
       "specialAttack": 65,
       "specialDefense": 79,
@@ -478,7 +478,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -510,7 +510,7 @@
       "defense": 55,
       "specialAttack": 90,
       "specialDefense": 80,
-      "speed": 110
+      "speed": 100
     },
     "types": [
       {
@@ -532,7 +532,7 @@
     },
     "types": [
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -550,7 +550,7 @@
     },
     "types": [
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -568,7 +568,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -586,7 +586,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -596,7 +596,7 @@
     "name": "Nidoqueen",
     "stats": {
       "hp": 90,
-      "attack": 92,
+      "attack": 82,
       "defense": 87,
       "specialAttack": 75,
       "specialDefense": 85,
@@ -604,12 +604,12 @@
     },
     "types": [
       {
-        "id": 11,
-        "name": "Ground"
+        "id": 8,
+        "name": "Poison"
       },
       {
-        "id": 14,
-        "name": "Poison"
+        "id": 9,
+        "name": "Ground"
       }
     ]
   },
@@ -617,16 +617,16 @@
     "id": 32,
     "name": "NidoranM",
     "stats": {
-      "hp": 46,
-      "attack": 57,
-      "defense": 40,
+      "hp": 55,
+      "attack": 47,
+      "defense": 52,
       "specialAttack": 40,
       "specialDefense": 40,
-      "speed": 50
+      "speed": 41
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -644,7 +644,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -654,7 +654,7 @@
     "name": "Nidoking",
     "stats": {
       "hp": 81,
-      "attack": 102,
+      "attack": 92,
       "defense": 77,
       "specialAttack": 85,
       "specialDefense": 75,
@@ -662,12 +662,12 @@
     },
     "types": [
       {
-        "id": 11,
-        "name": "Ground"
+        "id": 8,
+        "name": "Poison"
       },
       {
-        "id": 14,
-        "name": "Poison"
+        "id": 9,
+        "name": "Ground"
       }
     ]
   },
@@ -684,8 +684,8 @@
     },
     "types": [
       {
-        "id": 3,
-        "name": "Fairy"
+        "id": 1,
+        "name": "Normal"
       }
     ]
   },
@@ -696,14 +696,14 @@
       "hp": 95,
       "attack": 70,
       "defense": 73,
-      "specialAttack": 95,
+      "specialAttack": 85,
       "specialDefense": 90,
       "speed": 60
     },
     "types": [
       {
-        "id": 3,
-        "name": "Fairy"
+        "id": 1,
+        "name": "Normal"
       }
     ]
   },
@@ -720,7 +720,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -738,7 +738,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -756,11 +756,7 @@
     },
     "types": [
       {
-        "id": 3,
-        "name": "Fairy"
-      },
-      {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -772,17 +768,13 @@
       "hp": 140,
       "attack": 70,
       "defense": 45,
-      "specialAttack": 85,
+      "specialAttack": 75,
       "specialDefense": 50,
       "speed": 45
     },
     "types": [
       {
-        "id": 3,
-        "name": "Fairy"
-      },
-      {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -800,12 +792,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 8,
+        "name": "Poison"
       },
       {
-        "id": 14,
-        "name": "Poison"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -822,12 +814,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 8,
+        "name": "Poison"
       },
       {
-        "id": 14,
-        "name": "Poison"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -844,11 +836,11 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -866,11 +858,11 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -882,17 +874,17 @@
       "hp": 75,
       "attack": 80,
       "defense": 85,
-      "specialAttack": 110,
+      "specialAttack": 100,
       "specialDefense": 90,
       "speed": 50
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -910,11 +902,11 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       }
     ]
@@ -932,11 +924,11 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       }
     ]
@@ -954,11 +946,11 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -976,11 +968,11 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -998,7 +990,7 @@
     },
     "types": [
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -1008,7 +1000,7 @@
     "name": "Dugtrio",
     "stats": {
       "hp": 35,
-      "attack": 100,
+      "attack": 80,
       "defense": 50,
       "specialAttack": 50,
       "specialDefense": 70,
@@ -1016,7 +1008,7 @@
     },
     "types": [
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -1034,7 +1026,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -1052,7 +1044,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -1070,7 +1062,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -1088,7 +1080,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -1106,7 +1098,7 @@
     },
     "types": [
       {
-        "id": 4,
+        "id": 7,
         "name": "Fighting"
       }
     ]
@@ -1124,7 +1116,7 @@
     },
     "types": [
       {
-        "id": 4,
+        "id": 7,
         "name": "Fighting"
       }
     ]
@@ -1142,7 +1134,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -1160,7 +1152,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -1178,7 +1170,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -1196,7 +1188,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -1206,7 +1198,7 @@
     "name": "Poliwrath",
     "stats": {
       "hp": 90,
-      "attack": 95,
+      "attack": 85,
       "defense": 95,
       "specialAttack": 70,
       "specialDefense": 90,
@@ -1214,12 +1206,12 @@
     },
     "types": [
       {
-        "id": 4,
-        "name": "Fighting"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 7,
+        "name": "Fighting"
       }
     ]
   },
@@ -1236,7 +1228,7 @@
     },
     "types": [
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -1254,7 +1246,7 @@
     },
     "types": [
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -1267,12 +1259,12 @@
       "attack": 50,
       "defense": 45,
       "specialAttack": 135,
-      "specialDefense": 95,
+      "specialDefense": 85,
       "speed": 120
     },
     "types": [
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -1290,7 +1282,7 @@
     },
     "types": [
       {
-        "id": 4,
+        "id": 7,
         "name": "Fighting"
       }
     ]
@@ -1308,7 +1300,7 @@
     },
     "types": [
       {
-        "id": 4,
+        "id": 7,
         "name": "Fighting"
       }
     ]
@@ -1326,7 +1318,7 @@
     },
     "types": [
       {
-        "id": 4,
+        "id": 7,
         "name": "Fighting"
       }
     ]
@@ -1344,11 +1336,11 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -1366,11 +1358,11 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -1383,16 +1375,16 @@
       "attack": 105,
       "defense": 65,
       "specialAttack": 100,
-      "specialDefense": 70,
+      "specialDefense": 60,
       "speed": 70
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -1410,12 +1402,12 @@
     },
     "types": [
       {
-        "id": 14,
-        "name": "Poison"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 8,
+        "name": "Poison"
       }
     ]
   },
@@ -1432,12 +1424,12 @@
     },
     "types": [
       {
-        "id": 14,
-        "name": "Poison"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 8,
+        "name": "Poison"
       }
     ]
   },
@@ -1454,11 +1446,11 @@
     },
     "types": [
       {
-        "id": 10,
+        "id": 13,
         "name": "Rock"
       },
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -1476,11 +1468,11 @@
     },
     "types": [
       {
-        "id": 10,
+        "id": 13,
         "name": "Rock"
       },
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -1490,7 +1482,7 @@
     "name": "Golem",
     "stats": {
       "hp": 80,
-      "attack": 120,
+      "attack": 110,
       "defense": 130,
       "specialAttack": 55,
       "specialDefense": 65,
@@ -1498,11 +1490,11 @@
     },
     "types": [
       {
-        "id": 10,
+        "id": 13,
         "name": "Rock"
       },
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -1520,7 +1512,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -1538,7 +1530,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -1556,12 +1548,12 @@
     },
     "types": [
       {
-        "id": 15,
-        "name": "Psychic"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 11,
+        "name": "Psychic"
       }
     ]
   },
@@ -1578,12 +1570,12 @@
     },
     "types": [
       {
-        "id": 15,
-        "name": "Psychic"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 11,
+        "name": "Psychic"
       }
     ]
   },
@@ -1604,7 +1596,7 @@
         "name": "Electric"
       },
       {
-        "id": 16,
+        "id": 17,
         "name": "Steel"
       }
     ]
@@ -1626,7 +1618,7 @@
         "name": "Electric"
       },
       {
-        "id": 16,
+        "id": 17,
         "name": "Steel"
       }
     ]
@@ -1636,7 +1628,7 @@
     "name": "Farfetch'd",
     "stats": {
       "hp": 52,
-      "attack": 90,
+      "attack": 65,
       "defense": 55,
       "specialAttack": 58,
       "specialDefense": 62,
@@ -1644,12 +1636,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 1,
+        "name": "Normal"
       },
       {
-        "id": 13,
-        "name": "Normal"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -1666,12 +1658,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 1,
+        "name": "Normal"
       },
       {
-        "id": 13,
-        "name": "Normal"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -1684,16 +1676,16 @@
       "defense": 70,
       "specialAttack": 60,
       "specialDefense": 60,
-      "speed": 110
+      "speed": 100
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 1,
+        "name": "Normal"
       },
       {
-        "id": 13,
-        "name": "Normal"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -1710,7 +1702,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -1728,12 +1720,12 @@
     },
     "types": [
       {
-        "id": 12,
-        "name": "Ice"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 6,
+        "name": "Ice"
       }
     ]
   },
@@ -1750,7 +1742,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -1768,7 +1760,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -1786,7 +1778,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -1796,7 +1788,7 @@
     "name": "Cloyster",
     "stats": {
       "hp": 50,
-      "attack": 95,
+      "attack": 90,
       "defense": 180,
       "specialAttack": 85,
       "specialDefense": 45,
@@ -1804,12 +1796,12 @@
     },
     "types": [
       {
-        "id": 12,
-        "name": "Ice"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 6,
+        "name": "Ice"
       }
     ]
   },
@@ -1826,11 +1818,11 @@
     },
     "types": [
       {
-        "id": 8,
+        "id": 14,
         "name": "Ghost"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -1848,11 +1840,11 @@
     },
     "types": [
       {
-        "id": 8,
+        "id": 14,
         "name": "Ghost"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -1870,11 +1862,11 @@
     },
     "types": [
       {
-        "id": 8,
+        "id": 14,
         "name": "Ghost"
       },
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -1892,11 +1884,11 @@
     },
     "types": [
       {
-        "id": 10,
+        "id": 13,
         "name": "Rock"
       },
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -1914,7 +1906,7 @@
     },
     "types": [
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -1932,7 +1924,7 @@
     },
     "types": [
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -1950,7 +1942,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -1968,7 +1960,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2000,7 +1992,7 @@
       "defense": 70,
       "specialAttack": 80,
       "specialDefense": 80,
-      "speed": 150
+      "speed": 140
     },
     "types": [
       {
@@ -2022,11 +2014,11 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -2039,16 +2031,16 @@
       "attack": 95,
       "defense": 85,
       "specialAttack": 125,
-      "specialDefense": 75,
+      "specialDefense": 65,
       "speed": 55
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       },
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -2066,7 +2058,7 @@
     },
     "types": [
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -2084,7 +2076,7 @@
     },
     "types": [
       {
-        "id": 11,
+        "id": 9,
         "name": "Ground"
       }
     ]
@@ -2102,7 +2094,7 @@
     },
     "types": [
       {
-        "id": 4,
+        "id": 7,
         "name": "Fighting"
       }
     ]
@@ -2120,7 +2112,7 @@
     },
     "types": [
       {
-        "id": 4,
+        "id": 7,
         "name": "Fighting"
       }
     ]
@@ -2138,7 +2130,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -2156,7 +2148,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -2174,7 +2166,7 @@
     },
     "types": [
       {
-        "id": 14,
+        "id": 8,
         "name": "Poison"
       }
     ]
@@ -2192,12 +2184,12 @@
     },
     "types": [
       {
-        "id": 10,
-        "name": "Rock"
+        "id": 9,
+        "name": "Ground"
       },
       {
-        "id": 11,
-        "name": "Ground"
+        "id": 13,
+        "name": "Rock"
       }
     ]
   },
@@ -2214,12 +2206,12 @@
     },
     "types": [
       {
-        "id": 10,
-        "name": "Rock"
+        "id": 9,
+        "name": "Ground"
       },
       {
-        "id": 11,
-        "name": "Ground"
+        "id": 13,
+        "name": "Rock"
       }
     ]
   },
@@ -2236,7 +2228,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -2254,7 +2246,7 @@
     },
     "types": [
       {
-        "id": 9,
+        "id": 4,
         "name": "Grass"
       }
     ]
@@ -2272,7 +2264,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -2290,7 +2282,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2308,7 +2300,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2326,7 +2318,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2344,7 +2336,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2362,7 +2354,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2380,12 +2372,12 @@
     },
     "types": [
       {
-        "id": 15,
-        "name": "Psychic"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 11,
+        "name": "Psychic"
       }
     ]
   },
@@ -2402,11 +2394,7 @@
     },
     "types": [
       {
-        "id": 3,
-        "name": "Fairy"
-      },
-      {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -2424,11 +2412,11 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       },
       {
-        "id": 7,
+        "id": 10,
         "name": "Flying"
       }
     ]
@@ -2446,11 +2434,11 @@
     },
     "types": [
       {
-        "id": 12,
+        "id": 6,
         "name": "Ice"
       },
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
@@ -2486,7 +2474,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -2504,7 +2492,7 @@
     },
     "types": [
       {
-        "id": 0,
+        "id": 12,
         "name": "Bug"
       }
     ]
@@ -2522,7 +2510,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -2540,7 +2528,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2558,12 +2546,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -2580,12 +2568,12 @@
     },
     "types": [
       {
-        "id": 12,
-        "name": "Ice"
+        "id": 3,
+        "name": "Water"
       },
       {
-        "id": 17,
-        "name": "Water"
+        "id": 6,
+        "name": "Ice"
       }
     ]
   },
@@ -2602,7 +2590,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -2620,7 +2608,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -2638,7 +2626,7 @@
     },
     "types": [
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2674,7 +2662,7 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       }
     ]
@@ -2692,7 +2680,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -2710,11 +2698,11 @@
     },
     "types": [
       {
-        "id": 10,
+        "id": 13,
         "name": "Rock"
       },
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2732,11 +2720,11 @@
     },
     "types": [
       {
-        "id": 10,
+        "id": 13,
         "name": "Rock"
       },
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2754,11 +2742,11 @@
     },
     "types": [
       {
-        "id": 10,
+        "id": 13,
         "name": "Rock"
       },
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2776,11 +2764,11 @@
     },
     "types": [
       {
-        "id": 10,
+        "id": 13,
         "name": "Rock"
       },
       {
-        "id": 17,
+        "id": 3,
         "name": "Water"
       }
     ]
@@ -2798,12 +2786,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 13,
+        "name": "Rock"
       },
       {
         "id": 10,
-        "name": "Rock"
+        "name": "Flying"
       }
     ]
   },
@@ -2820,7 +2808,7 @@
     },
     "types": [
       {
-        "id": 13,
+        "id": 1,
         "name": "Normal"
       }
     ]
@@ -2838,12 +2826,12 @@
     },
     "types": [
       {
-        "id": 7,
-        "name": "Flying"
+        "id": 6,
+        "name": "Ice"
       },
       {
-        "id": 12,
-        "name": "Ice"
+        "id": 10,
+        "name": "Flying"
       }
     ]
   },
@@ -2864,7 +2852,7 @@
         "name": "Electric"
       },
       {
-        "id": 7,
+        "id": 10,
         "name": "Flying"
       }
     ]
@@ -2882,11 +2870,11 @@
     },
     "types": [
       {
-        "id": 6,
+        "id": 2,
         "name": "Fire"
       },
       {
-        "id": 7,
+        "id": 10,
         "name": "Flying"
       }
     ]
@@ -2904,7 +2892,7 @@
     },
     "types": [
       {
-        "id": 2,
+        "id": 16,
         "name": "Dragon"
       }
     ]
@@ -2922,7 +2910,7 @@
     },
     "types": [
       {
-        "id": 2,
+        "id": 16,
         "name": "Dragon"
       }
     ]
@@ -2940,11 +2928,11 @@
     },
     "types": [
       {
-        "id": 2,
+        "id": 16,
         "name": "Dragon"
       },
       {
-        "id": 7,
+        "id": 10,
         "name": "Flying"
       }
     ]
@@ -2962,7 +2950,7 @@
     },
     "types": [
       {
-        "id": 15,
+        "id": 11,
         "name": "Psychic"
       }
     ]
