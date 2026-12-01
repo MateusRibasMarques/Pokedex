@@ -61,6 +61,15 @@ class PokemonServiceTest {
     }
 
     @Test
+    void updateRejectsNameUsedByAnotherPokemon() {
+        when(pokemonRepository.existsById(152)).thenReturn(true);
+        when(pokemonRepository.existsByNameIgnoreCaseAndIdNot("Pikachu", 152)).thenReturn(true);
+
+        assertThrows(DuplicateResourceException.class, () -> pokemonService.update(152, request(" Pikachu ", List.of())));
+        verify(pokemonRepository, never()).save(any(Pokemon.class));
+    }
+
+    @Test
     void findByIdThrowsWhenPokemonDoesNotExist() {
         when(pokemonRepository.findById(999)).thenReturn(Optional.empty());
 

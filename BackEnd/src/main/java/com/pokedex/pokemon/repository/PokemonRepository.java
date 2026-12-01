@@ -10,4 +10,6 @@ public interface PokemonRepository extends MongoRepository<Pokemon, Integer> {
     Optional<Pokemon> findFirstByOrderByIdDesc();
 
     boolean existsByNameIgnoreCase(String name);
+
+    boolean existsByNameIgnoreCaseAndIdNot(String name, Integer id);
 }

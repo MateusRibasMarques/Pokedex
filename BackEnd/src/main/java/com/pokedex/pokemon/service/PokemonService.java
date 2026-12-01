@@ -53,6 +53,11 @@ public class PokemonService {
             throw new ResourceNotFoundException("Pokémon " + id + " não encontrado");
         }
 
+        String normalizedName = request.name().trim();
+        if (pokemonRepository.existsByNameIgnoreCaseAndIdNot(normalizedName, id)) {
+            throw new DuplicateResourceException("Já existe um Pokémon com o nome " + normalizedName);
+        }
+
         Pokemon updated = pokemonRepository.save(pokemonMapper.toEntity(id, request));
         return pokemonMapper.toResponse(updated);
     }
